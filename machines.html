@@ -12,7 +12,18 @@
 <main>
 <section class="page-hero"><div class="container"><span class="eyebrow">OUR EQUIPMENT</span><h1>Machinery Solutions</h1><p>Explore the machinery and systems we procure, install, commission and support for clients across Nigeria.</p></div></section>
 
-<section class="section" id="vffs">
+<section class="section" style="padding:28px 0 0">
+<div class="container">
+  <div class="filter-bar machine-filter-bar" aria-label="Filter machines by category">
+    <button class="filter active" type="button" data-machine-filter="all" aria-pressed="true">All Machines</button>
+    <button class="filter" type="button" data-machine-filter="vffs" aria-pressed="false">VFFS &amp; Packaging</button>
+    <button class="filter" type="button" data-machine-filter="water-production" aria-pressed="false">Water Production</button>
+    <button class="filter" type="button" data-machine-filter="water-treatment" aria-pressed="false">Water Treatment</button>
+  </div>
+</div>
+</section>
+
+<section class="section" id="vffs" data-machine-category="vffs">
 <div class="container">
   <div class="section-heading"><div><span class="eyebrow">01 • PACKAGING</span><h2>VFFS &amp; Packaging Machinery</h2></div><p>Packaging solutions for different products and production requirements.</p></div>
   <div class="machine-grid">
@@ -29,7 +40,7 @@
 </div>
 </section>
 
-<section class="section section-soft" id="water-production">
+<section class="section section-soft" id="water-production" data-machine-category="water-production">
 <div class="container">
   <div class="section-heading"><div><span class="eyebrow">02 • WATER &amp; BEVERAGE</span><h2>Water &amp; Beverage Production Equipment</h2></div><p>Equipment for water and beverage production projects.</p></div>
   <div class="machine-grid">
@@ -42,7 +53,7 @@
 </div>
 </section>
 
-<section class="section" id="water-treatment">
+<section class="section" id="water-treatment" data-machine-category="water-treatment">
 <div class="container">
   <div class="section-heading"><div><span class="eyebrow">03 • WATER TREATMENT</span><h2>Industrial &amp; Domestic Water Treatment</h2></div><p>Water-treatment systems designed around the needs of homes, businesses and institutions.</p></div>
   <div class="cards two">
