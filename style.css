@@ -7,3 +7,9 @@
 
 /* Keep machine category action labels readable on blue buttons */
 .machine-category-cards .service-card a.btn-primary{color:#fff;}
+
+/* Homepage solution cards: consistent photo slots for category images */
+.home-solution-card{padding:26px;overflow:hidden}
+.home-solution-card .solution-card-image{height:175px;min-height:175px;margin:-26px -26px 20px;border:0;border-radius:18px 18px 0 0}
+.home-solution-card .solution-card-image img{height:175px;min-height:175px;object-fit:cover}
+.home-solution-card .solution-card-image .placeholder-label{padding:14px;font-size:.78rem}
