@@ -4,3 +4,6 @@
 
 /* ALPH TECH brand logos */
 .brand{display:inline-flex;align-items:center;flex-shrink:0}.brand-logo{display:block;width:205px;height:auto;max-height:54px;object-fit:contain}.footer-brand{margin:0 0 12px}.footer-logo{width:220px;max-height:58px}.footer .footer-brand{color:#fff}@media(max-width:600px){.brand-logo{width:165px;max-height:44px}.footer-logo{width:190px;max-height:50px}}
+
+/* Keep machine category action labels readable on blue buttons */
+.machine-category-cards .service-card a.btn-primary{color:#fff;}
