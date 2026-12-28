@@ -13,3 +13,25 @@
 .home-solution-card .solution-card-image{height:175px;min-height:175px;margin:-26px -26px 20px;border:0;border-radius:18px 18px 0 0}
 .home-solution-card .solution-card-image img{height:175px;min-height:175px;object-fit:cover}
 .home-solution-card .solution-card-image .placeholder-label{padding:14px;font-size:.78rem}
+
+
+/* Supermarket and mall food factory case studies */
+.supermarket-factory-section .section-heading{align-items:start}
+.supermarket-intro{max-width:900px;margin:0 0 34px}
+.supermarket-intro h3{color:var(--navy);margin:22px 0 8px}
+.supermarket-intro p{color:var(--muted);margin:0}
+.supermarket-service-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px;margin:12px 0 0}
+.supermarket-project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.supermarket-project-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.supermarket-project-heading{padding:24px 24px 10px}
+.supermarket-project-heading h3{color:var(--navy);margin:8px 0}
+.supermarket-project-heading p{color:var(--muted);margin:0}
+.supermarket-photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px 20px 22px}
+.supermarket-photo-slot{min-height:175px;border-radius:12px}
+.supermarket-photo-slot img{min-height:175px}
+.supermarket-photo-slot .placeholder-label{padding:12px;font-size:.76rem}
+.supermarket-photo-slot .placeholder-label small{font-size:.72rem;text-transform:none;letter-spacing:0}
+.supermarket-cta{margin-top:28px;padding:26px;background:#eaf4fd;border:1px solid #cfe5f7;border-radius:var(--radius)}
+.supermarket-cta h3{color:var(--navy);margin:0 0 8px}
+.supermarket-cta p{color:#27465f;max-width:850px;margin:0 0 18px}
+@media(max-width:720px){.supermarket-project-grid{grid-template-columns:1fr}.supermarket-service-list{grid-template-columns:1fr}.supermarket-photo-grid{gap:9px;padding:12px}.supermarket-photo-slot{min-height:145px}.supermarket-photo-slot img{min-height:145px}.supermarket-project-heading{padding:20px 18px 8px}}
