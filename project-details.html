@@ -47,7 +47,10 @@ for(let i=1;i<=p.count;i++){
  const src=i===1?"images/projects/project-"+n+".jpg":"images/projects/project-"+n+"-"+i+".jpg";
  const slot=document.createElement("div");slot.className="image-placeholder";
  const img=document.createElement("img");img.src=src;img.alt=p.title+" — project photograph "+i;img.loading="lazy";img.decoding="async";
- img.onerror=function(){slot.remove();};slot.appendChild(img);gallery.appendChild(slot);
+ const placeholderMap={1:"vffs",2:"bottled-water",3:"sachet-water",4:"pet-blowing",5:"laser-coding",6:"machine-repairs"};
+ const fallback="images/projects/placeholders/"+placeholderMap[id]+".svg";
+ img.onerror=function(){if(img.dataset.fallbackApplied){slot.remove();return;}img.dataset.fallbackApplied="true";img.src=fallback;img.alt=p.title+" — illustrative placeholder image; replace with original project photograph";};
+ slot.appendChild(img);gallery.appendChild(slot);
 }
 })();
 </script>
